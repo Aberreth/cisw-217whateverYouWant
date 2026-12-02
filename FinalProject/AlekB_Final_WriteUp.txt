@@ -19,6 +19,10 @@ Queries:
 Reflection:
 	I chose this topic because I thought it was a good way to use the biggest database I already had, all the music I own. I was already familiar with gathering this information, since I use the MusicBrainz Picard program to apply metadata to my songs. 
 
-	The biggest challenge I faced was how relatively simple music information was, which I overestimated. It was difficult trying to come up with tables and information to add to the database, to meet the complexity and challenge requirements of the task, but I'm glad that it was adequate enough that it wasn't brought up as an issue when you looked at my work before. Another difficulty came from deciding to capitalize some column names early on, leading to some issues when writing queries, so I'll remember to not use capitalization the way I did in future database projects.
+	The biggest challenge I faced was how relatively simple music information was, which I overestimated. It was difficult trying to come up with tables and information to add to the database, to meet the complexity and challenge requirements of the task, but I'm glad that 
+it was adequate enough that it wasn't brought up as an issue when you looked at my work before. Another difficulty came from deciding to capitalize some column names early on, leading to some issues when writing queries, so I'll remember to not use capitalization the way I
+did in future database projects.
 
+	A challenge that haunted me throughout the semester, but hadn't really been a big problem until now, was my inability to do work at home due to a technical issue. PgAdmin would work on my laptop, however when installing it, I messed something up. This error caused 
+PgAdmin to fail to start every time I opened it, but when I tried to reinstall to fix the bug, it believed it was installed. I couldn't find where it had been installed at to completely delete it, so I decided to just do my work in class, which largely, I have been able to do.
 	

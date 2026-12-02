@@ -1,0 +1,24 @@
+Tables:
+	songs - The main table of my database. It includes information about artist, album, date, etc for 20 (21 after the insert query) songs.
+	artists - Contains information about artists, including the number of songs they authored in the database.
+	albums - Contains album name, date, and the total number of tracks on the album
+	genre - Contains genre names, and a very quick and likely inaccurate description of the genre.
+	publisher - Contains publisher name. That's it, it was kind of the last thing I could think of for a table
+
+Relationships and decisions:
+	Everything is related to the songs table, and expands on the data included within. Songs are the most important information in the database, so they are the focus. The 
+	songs table has more rows and columns than asked for because the other tables are relatively simple, due to having less information to include.
+
+Queries:
+	1. Inserts a song into the table, including inserting data into all related tables.
+	2. Joins the albums and artists tables, to give album artist information
+	3. Aggregates song count information from the artists table, giving an overview of how many songs are in the database.
+	4. Uses the where clause to select all the albums with more than 1 track, which excludes single releases.
+	5. I honestly couldn't come up with anything, sorry.
+
+Reflection:
+	I chose this topic because I thought it was a good way to use the biggest database I already had, all the music I own. I was already familiar with gathering this information, since I use the MusicBrainz Picard program to apply metadata to my songs. 
+
+	The biggest challenge I faced was how relatively simple music information was, which I overestimated. It was difficult trying to come up with tables and information to add to the database, to meet the complexity and challenge requirements of the task, but I'm glad that it was adequate enough that it wasn't brought up as an issue when you looked at my work before. Another difficulty came from deciding to capitalize some column names early on, leading to some issues when writing queries, so I'll remember to not use capitalization the way I did in future database projects.
+
+	
